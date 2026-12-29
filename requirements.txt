@@ -1,5 +1,0 @@
-flask
-pandas
-sqlalchemy>=2
-pymysql
-cryptography
